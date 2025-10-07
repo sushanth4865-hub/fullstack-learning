@@ -1,6 +1,12 @@
 /*
 
+datatypes are divided into
+1) primitives
+2) non-primitive
+
 8 Datatypes:
+
+Primitives:
 
 String
 Number
@@ -10,10 +16,13 @@ Bigint - for abritarary numbers that are very large
 Undefined - no definition, may be in future it will get defined
 null -  empty
 
-Object
-
 Symbol - when you want to make something unique, we use symbol.
 
+Non-Primitives:
+
+Object
+
+Array, functions - are subset of objects
 
 */
 
